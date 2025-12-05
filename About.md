@@ -1,0 +1,5 @@
+# About UnderGrad
+
+UnderGrad was created in 2025 while I was a Physics Masters student at the University of Surrey. While talking with some coursemates and collaborating with a few of them in writing reports and papers, it appeared to me that most of them used Microsoft Word even though they complained about its faulty formatting. When I asked why they don't use LaTeX instead, almost everyone replied that it seemed too intimidating and seemed like too much work when they were already more than well acquainted with Word and had developed incredible patience for its quirks. So, I decided to create a program that simplifies the LaTeX editing process, making it faster and more accessible. 
+
+I started work on UnderGrad in my first semester of Year 3, and finished version 1.0 just before Christmas of the same year.  
