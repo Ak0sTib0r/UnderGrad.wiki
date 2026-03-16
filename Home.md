@@ -295,11 +295,11 @@ However, you don't have to wait for the latex.json file to be updated to get new
 
 Upon opening UnderGrad, you will be greeted with the following screen (without Roman numerals)
 
-![]('UnderGrad/MainAnno.png')
+![](UnderGrad/MainAnno.png)
 
 **I** will prompt you to name your file. 
 
-<img src="UnderGrad/NewDoc.PNG" width="400" height="240"/>
+![](UnderGrad/NewDoc.PNG)
 
 Once you give a name and click OK, VSCode should open a .tex file with your pre-defined template. You can open previous projects by clicking **II**. You'll be directed to your generation path.
 
